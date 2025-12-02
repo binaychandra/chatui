@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import HomePage from './components/HomePage';
 import NPDPage from './components/NPDPage';
 import KnowledgeBasePage from './components/KnowledgeBasePage';
+import ProductsPage from './components/ProductsPage';
 import Layout from './components/Layout';
 import Header from './components/Header';
 import HelloPage from './components/HelloPage';
@@ -38,6 +39,7 @@ function App() {
               <Route path="/hello" element={<HelloPage />} />
               <Route path="/" element={<HomePage />} />
               <Route path="/npd" element={<NPDPage />} />
+              <Route path="/products" element={<ProductsPage />} />
             </Routes>
           </div>
 

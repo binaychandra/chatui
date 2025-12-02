@@ -134,7 +134,7 @@ const Sidebar: React.FC<SidebarProps> = ({ isCollapsed, toggleSidebar, mode = 'a
                 const Icon = item.icon;
                 const isActive = activeItem === item.label;
                 const linkTo = mode === 'manual'
-                  ? (item.label === 'Pipeline' ? '/npd' : item.label === 'Dashboard' ? '/' : '#')
+                  ? (item.label === 'Pipeline' ? '/npd' : item.label === 'Dashboard' ? '/' : item.label === 'Products' ? '/products' : '#')
                   : (item.label === 'Knowledge Base' ? '/knowledge-base' : item.label === 'Dashboard' ? '/' : '#');
 
                 return (
